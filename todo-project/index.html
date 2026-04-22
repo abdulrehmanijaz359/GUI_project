@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To Do App</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+      <div class="topbar-left" id="home-label">Home</div>
+      <div class="topbar-right">
+
+        <!-- Language dropdown -->
+        <div class="lang-wrap">
+          <button class="lang-btn" id="lang-btn">
+            <span id="lang-label">English</span>
+            <span class="chevron">&#9662;</span>
+          </button>
+          <div class="lang-dropdown" id="lang-dropdown">
+            <div class="lang-dropdown-label" id="dd-label">Language</div>
+            <div class="lang-option" id="opt-en">
+              <span class="opt-text">English</span>
+              <span class="check" id="check-en">&#10003;</span>
+            </div>
+            <div class="lang-option" id="opt-fi">
+              <span class="opt-text">Suomi</span>
+              <span class="check" id="check-fi"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Theme toggle -->
+        <button class="theme-btn" id="theme-btn" title="Toggle theme">&#9728;</button>
+
+      </div>
+    </div>
+
+    <!-- CARD BODY -->
+    <div class="card-body">
+
+      <!-- Input Row -->
+      <div class="input-row">
+        <input class="task-input" id="task-input" type="text" placeholder="Enter your task"/>
+        <button class="submit-btn" id="submit-btn">Submit</button>
+      </div>
+
+      <!-- Table Header -->
+      <div class="table-header">
+        <span id="col-name">Name</span>
+        <span id="col-status">Status</span>
+      </div>
+
+      <!-- Task List -->
+      <div id="task-list"></div>
+
+    </div>
+  </div>
+
+  <script src="js/strings.js"></script>
+  <script src="js/tasks.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
